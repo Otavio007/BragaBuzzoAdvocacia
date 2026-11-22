@@ -275,7 +275,7 @@ export function FloatingWhatsApp() {
                 className="floating-contact-option"
                 icon={false}
               >
-                Imobiliária <ArrowUpRight size={16} />
+                Negócios Imobiliários <ArrowUpRight size={16} />
               </WhatsApp>
             </div>
           )}
@@ -307,7 +307,7 @@ export function Header({ area }: { area: Area }) {
     <header className="site-header">
       <div className="container header-inner">
         <Brand />
-        <span className="header-area">{area}</span>
+        <span className="header-area">{area === "Imobiliária" ? "Negócios Imobiliários" : area}</span>
         <button
           className="menu-toggle"
           onClick={() => setOpen(!open)}
@@ -340,7 +340,7 @@ export function Header({ area }: { area: Area }) {
             className="switch-area"
             to={area === "Advocacia" ? "/imobiliaria" : "/advocacia"}
           >
-            {area === "Advocacia" ? "Imobiliária" : "Advocacia"}{" "}
+            {area === "Advocacia" ? "Negócios Imobiliários" : "Advocacia"}{" "}
             <ArrowUpRight size={14} />
           </Link>
         </nav>
@@ -370,7 +370,7 @@ export function Footer({ area }: { area?: Area }) {
             Advocacia <ArrowUpRight size={14} />
           </Link>
           <Link to="/imobiliaria">
-            Imobiliária <ArrowUpRight size={14} />
+            Negócios Imobiliários <ArrowUpRight size={14} />
           </Link>
           {s.instagram && (
             <a href={s.instagram} target="_blank" rel="noreferrer">
@@ -387,7 +387,7 @@ export function Footer({ area }: { area?: Area }) {
       <div className="container footer-bottom">
         <span>
           © {new Date().getFullYear()} {s.brand}
-          {area ? ` · ${area}` : ""}
+          {area ? ` · ${area === "Imobiliária" ? "Negócios Imobiliários" : area}` : ""}
         </span>
         <span>
           {s.showDemoNotice

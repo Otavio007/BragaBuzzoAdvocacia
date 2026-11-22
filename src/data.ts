@@ -30,7 +30,7 @@ export const initialData: SiteData = {
     lawDescription: "Advocacia ética e de resultado",
     lawImage: companyPhoto,
     lawButton: "Conheça a advocacia",
-    estateTitle: "Imobiliária",
+    estateTitle: "Negócios Imobiliários",
     estateDescription:
       "Encontre um novo lugar para viver, trabalhar e construir a sua história.",
     estateImage: companyPhoto,
@@ -48,14 +48,13 @@ export const initialData: SiteData = {
     heroButton: "Contato",
     aboutEyebrow: "ADVOGADOS ASSOCIADOS",
     aboutTitle: "Sobre nós",
-    aboutText:
-      "Com escritório estabelecido desde abril de 2.002, a Braga e Buzzo Advogados Associados, através de seus sócios, os advogados Luiz Gustavo Fornaziero Buzzo e Roberto Braga, sempre atuou com o objetivo de ser reconhecida por uma advocacia pessoal, de resultado e comprometida com a satisfação dos nossos clientes.\n\nOs diversos anos de profícua atuação nos garantem experiência, confiança e uma excelente imagem no meio jurídico.\n\nTemos como objetivo sempre prestar um atendimento direto e pessoal, buscando, com ética e transparência, soluções rápidas e eficazes para atender aos anseios de nossos clientes.\n\nCom amplo comprometimento social, nosso escritório sempre atuou também de maneira voluntária e solidária junto a diversas entidades filantrópicas de nossa cidade (APAE, Irmandade de Misericórdia e Lar Escola Vó Antonieta), reforçando nosso compromisso com uma sociedade mais justa e igualitária.",
+    aboutText: "Fundada em abril de 2002, a Braga e Buzzo Advogados Associados, por meio de seus sócios, Luiz Gustavo Fornaziero Buzzo e Roberto Braga, construiu sua trajetória pautada pela ética, pela excelência técnica e pelo compromisso com seus clientes.\n\nAo longo de mais de duas décadas de atuação, consolidamos experiência e credibilidade, sempre valorizando a confiança, a responsabilidade e a qualidade dos serviços jurídicos prestados.\n\nNossa atuação é orientada pelo atendimento personalizado, pelo relacionamento direto com nossos clientes e pela busca de soluções jurídicas eficazes, conduzidas com transparência, dedicação e rigor técnico, tendo como propósito oferecer segurança e tranquilidade em cada etapa de sua demanda.",
     aboutImage: companyPhoto,
     teamTitle: "Sócios",
     servicesTitle: "Serviços",
     contactTitle: "Contato",
     contactText: "E-mail: contato@bragaebuzzo.com.br",
-    estateEyebrow: "BRAGA E BUZZO · IMOBILIÁRIA",
+    estateEyebrow: "BRAGA E BUZZO · NEGÓCIOS IMOBILIÁRIOS",
     estateTitle: "Um novo lugar.\nNovas possibilidades.",
     estateText:
       "Explore imóveis para alugar e encontre o espaço que combina com o seu próximo capítulo.",

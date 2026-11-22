@@ -3053,3 +3053,44 @@ html {
 }
 .developer-credit:hover,
 .developer-credit:focus-visible { text-decoration-color: currentColor; }
+
+/* Refinamentos solicitados pelo escritório. */
+.entrance-background { opacity: .65; }
+.entrance-page::before {
+  background: linear-gradient(180deg, #fafbf9b8, #fafbf914 45%, #fafbf9d9);
+}
+.entrance-page .choice-card {
+  height: clamp(350px, 47vh, 490px);
+  color: var(--ink);
+  border-color: #ffffffbd;
+}
+.entrance-page .choice-shade,
+.entrance-page .choice-card:last-child .choice-shade {
+  background: linear-gradient(135deg, #f8fcf2d9, #e4eee6b8);
+}
+.entrance-page .choice-content > p { color: var(--ink); font-size: 14px; }
+.entrance-page .choice-content h2 { font-size: clamp(28px, 3vw, 40px); }
+.entrance-page .choice-icon,
+.entrance-page .choice-action { border-color: #244f5640; }
+.entrance-page .choice-top { font-size: 11px; letter-spacing: 1.3px; }
+.entrance-page .circle-arrow { background: var(--primary); color: white; }
+.entrance-contact > .entrance-contact-links {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 36px;
+  border-top: 1px solid #244f5626;
+  padding-top: 18px;
+}
+.entrance-contact-links a { display: flex; gap: 12px; align-items: flex-start; }
+.entrance-contact-links a > span { display: grid; gap: 5px; }
+.entrance-contact-links a > span > span { font-size: 14px; overflow-wrap: anywhere; }
+.entrance-contact-links a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.law-hero { overflow: hidden; }
+.law-hero > img { filter: grayscale(1); transform: scale(1.17); object-position: center 58%; }
+@media (max-width: 700px) {
+  .entrance-page .choice-card { height: 310px; }
+  .entrance-page .choice-top { font-size: 10px; }
+  .entrance-contact > .entrance-contact-links { flex-direction: column; gap: 20px; }
+  .law-hero > img { transform: scale(1.1); object-position: 57% center; }
+}

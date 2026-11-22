@@ -3,6 +3,9 @@ import { Link, useParams } from "react-router-dom";
 import {
   ArrowRight,
   Clock3,
+  Phone,
+  Smartphone,
+  Mail,
   ArrowUpRight,
   Scale,
   Building2,
@@ -36,11 +39,13 @@ import type { Filters, Property } from "./types";
 export function Entrance() {
   const { data } = useSite();
   const s = data!.settings;
+  const email = data!.content.contactText.match(/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i)?.[0];
+  const mobile = s.whatsapp.replace(/^55/, "").replace(/^(\d{2})(\d{5})(\d{4})$/, "($1) $2-$3");
   return (
     <div className="entrance-page">
       <img className="entrance-background" src={s.lawImage} alt="" fetchPriority="high" />
       <PageMeta
-        title={`${s.brand} | Advocacia e Imobiliária`}
+        title={`${s.brand} | Advocacia e Negócios Imobiliários`}
         description={s.entranceText}
       />
       <header className="entrance-header container">
@@ -66,7 +71,7 @@ export function Entrance() {
               description: s.estateDescription,
               button: s.estateButton,
               Icon: Building2,
-              label: "02 / IMOBILIÁRIA",
+              label: "02 / NEGÓCIOS IMOBILIÁRIOS",
             },
           ].map(({ path, title, description, button, Icon, label }) => (
             <Link to={path} className="choice-card" key={path}>
@@ -93,6 +98,11 @@ export function Entrance() {
         <div className="entrance-contact">
           <div><MapPin size={19} aria-hidden="true" /><div><strong>Nosso endereço</strong><p>{s.address}</p></div></div>
           <div><Clock3 size={19} aria-hidden="true" /><div><strong>Horário de funcionamento</strong><p>{s.hours}</p></div></div>
+          <div className="entrance-contact-links">
+            {s.phone && <a href={`tel:${s.phone.replace(/[^\d+]/g, "")}`}><Phone size={18} aria-hidden="true" /><span><strong>Telefone</strong><span>{s.phone}</span></span></a>}
+            {s.whatsapp && <a href={`tel:+${s.whatsapp}`}><Smartphone size={18} aria-hidden="true" /><span><strong>Celular</strong><span>{mobile}</span></span></a>}
+            {email && <a href={`mailto:${email}`}><Mail size={18} aria-hidden="true" /><span><strong>E-mail</strong><span>{email}</span></span></a>}
+          </div>
         </div>
       </main>
       <div className="entrance-footer container">
@@ -100,7 +110,7 @@ export function Entrance() {
           © {new Date().getFullYear()} {s.brand}
         </span>
         <span>
-          Advocacia & Imobiliária
+          Advocacia & Negócios Imobiliários
           {s.showDemoNotice && (
             <>
               {" "}
