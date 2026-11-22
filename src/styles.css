@@ -3094,3 +3094,11 @@ html {
   .entrance-contact > .entrance-contact-links { flex-direction: column; gap: 20px; }
   .law-hero > img { transform: scale(1.1); object-position: 57% center; }
 }
+
+/* Foto institucional de Negócios Imobiliários: cinza com tonalidade da marca. */
+.estate-hero-image { overflow: hidden; background: var(--primary); }
+.estate-hero-image img {
+  filter: grayscale(1);
+  opacity: .88;
+  object-position: center;
+}

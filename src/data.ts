@@ -33,7 +33,7 @@ export const initialData: SiteData = {
     estateTitle: "Negócios Imobiliários",
     estateDescription:
       "Encontre um novo lugar para viver, trabalhar e construir a sua história.",
-    estateImage: companyPhoto,
+    estateImage: "/images/empresa/fachada-negocios-imobiliarios.png",
     estateButton: "Encontre seu imóvel",
     footerText: "Proximidade para entender. Cuidado para acompanhar.",
     entranceHeaderNote: "CONEXÕES QUE ABREM CAMINHOS",
@@ -58,7 +58,7 @@ export const initialData: SiteData = {
     estateTitle: "Um novo lugar.\nNovas possibilidades.",
     estateText:
       "Explore imóveis para alugar e encontre o espaço que combina com o seu próximo capítulo.",
-    estateImage: companyPhoto,
+    estateImage: "/images/empresa/fachada-negocios-imobiliarios.png",
     catalogEyebrow: "ESPAÇOS PARA NOVAS HISTÓRIAS",
     catalogTitle: "Encontre o seu lugar.",
     estateDiscoverButton: "Encontre seu próximo endereço",
