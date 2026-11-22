@@ -65,7 +65,7 @@ export const initialData: SiteData = {
     teamEyebrow: "NOSSA EQUIPE",
     servicesEyebrow: "ÁREAS DE ATUAÇÃO",
     servicesText:
-      "Visando uma advocacia de resultado e em constante aprimoramento, atuamos nas áreas administrativas, contenciosa e litigiosa, nas seguintes áreas:\n\nEm todos os nossos ramos de trabalho buscamos manter sempre um contato direto e pessoal com o cliente, focando nossa atuação em suas reais necessidades, para apresentarmos resultados rápidos, eficazes e práticos, com transparência, comprometimento e responsabilidade.",
+      "Orientados pela busca constante de aprimoramento e pela excelência na prestação de serviços jurídicos, atuamos tanto na esfera consultiva e administrativa quanto na contenciosa, abrangendo as seguintes áreas do Direito:\n\nAcreditamos que uma advocacia de qualidade se constrói a partir da proximidade, da confiança e da compreensão das necessidades de cada cliente. Por isso, privilegiamos o atendimento direto e personalizado, dedicando-nos à análise de cada caso e à busca de soluções práticas e eficazes, com ética, transparência, comprometimento e responsabilidade.",
     aboutCaption: "BRAGA E BUZZO ADVOGADOS ASSOCIADOS",
     contactEyebrow: "ESTAMOS POR PERTO",
     contactButton: "Fale pelo WhatsApp",
