@@ -447,7 +447,7 @@ html {
 .law-hero-shade {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, #102e35ed, #183b4290 60%, #183b4220);
+  background: linear-gradient(90deg, #102e35db, #183b4266 55%, #183b420a);
 }
 .law-hero-inner {
   position: relative;
@@ -2322,7 +2322,7 @@ html {
     font-size: 8px;
   }
   .law-hero-shade {
-    background: linear-gradient(90deg, #102e35eb, #183b42ae);
+    background: linear-gradient(90deg, #102e35d9, #183b4266);
   }
   .hero-scroll {
     margin-top: 50px;
@@ -3087,7 +3087,7 @@ html {
 .entrance-contact-links a > span > span { font-size: 14px; overflow-wrap: anywhere; }
 .entrance-contact-links a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .law-hero { overflow: hidden; }
-.law-hero > img { filter: grayscale(1); transform: scale(1.17); object-position: center 58%; }
+.law-hero > img { filter: grayscale(.35) saturate(.9) brightness(1.08); transform: scale(1.17); object-position: center 58%; }
 @media (max-width: 700px) {
   .entrance-page .choice-card { height: 310px; }
   .entrance-page .choice-top { font-size: 10px; }
@@ -3095,10 +3095,10 @@ html {
   .law-hero > img { transform: scale(1.1); object-position: 57% center; }
 }
 
-/* Foto institucional de Negócios Imobiliários: cinza com tonalidade da marca. */
+/* Cores naturais suaves e uma tonalidade discreta da marca. */
 .estate-hero-image { overflow: hidden; background: var(--primary); }
 .estate-hero-image img {
-  filter: grayscale(1);
-  opacity: .88;
+  filter: grayscale(.35) saturate(.9) brightness(1.06);
+  opacity: .97;
   object-position: center;
 }
