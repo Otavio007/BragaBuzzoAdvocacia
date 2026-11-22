@@ -3087,7 +3087,7 @@ html {
 .entrance-contact-links a > span > span { font-size: 14px; overflow-wrap: anywhere; }
 .entrance-contact-links a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .law-hero { overflow: hidden; }
-.law-hero > img { filter: grayscale(.35) saturate(.9) brightness(1.08); transform: scale(1.17); object-position: center 58%; }
+.law-hero > img { filter: grayscale(1) brightness(1.18) contrast(.88); transform: scale(1.17); object-position: center 58%; }
 @media (max-width: 700px) {
   .entrance-page .choice-card { height: 310px; }
   .entrance-page .choice-top { font-size: 10px; }
@@ -3095,10 +3095,10 @@ html {
   .law-hero > img { transform: scale(1.1); object-position: 57% center; }
 }
 
-/* Cores naturais suaves e uma tonalidade discreta da marca. */
+/* Preto e branco luminoso, com contraste suave. */
 .estate-hero-image { overflow: hidden; background: var(--primary); }
 .estate-hero-image img {
-  filter: grayscale(.35) saturate(.9) brightness(1.06);
-  opacity: .97;
+  filter: grayscale(1) brightness(1.16) contrast(.88);
+  opacity: 1;
   object-position: center;
 }
